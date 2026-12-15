@@ -17,7 +17,7 @@ Official download page: **https://arxveil.web.app/download/**
 
 Please read the install guide on the official site before installing.
 
-Current version: **v1.1.0**
+Current version: **v1.0.0**
 
 ## Privacy
 
