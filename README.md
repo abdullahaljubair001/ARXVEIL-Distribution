@@ -15,8 +15,6 @@ ARXVEIL protects your Android phone while you browse, install apps, and take cal
 
 Official download page: **https://arxveil.web.app/download/**
 
-[![Get it on Obtainium](https://img.shields.io/badge/Get%20it%20on-Obtainium-blue)](obtainium://add/https://github.com/abdullahaljubair001/ARXVEIL-Distribution)
-
 Please read the install guide on the official site before installing.
 
 Current version: **v1.0.0**
